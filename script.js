@@ -1,5 +1,9 @@
 function firstChar(text) {
-  // your code here
+  let x  = text.split("")
+	if(x[0]==" "){
+		return ""
+	}
+	return x[0]
 }
 
 // Do not change the code below
